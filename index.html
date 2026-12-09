@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Principles Over Patterns (POP) | Mentoría 1 a 1 de mercados financieros</title>
+<meta name="description" content="Mentoría personalizada 1 a 1 de mercados financieros: análisis técnico, matemático y fundamental, estrategia propia, gestión de riesgo y psicología. Incluye herramientas para MT5. Casi un año de formación.">
+<link rel="canonical" href="https://TU-USUARIO.github.io/">
+<link rel="icon" href="logo.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Principles Over Patterns (POP): mentoría de mercados financieros">
+<meta property="og:description" content="Entiende el mercado. Desarrolla tu ventaja. Domínate a ti mismo. Mentoría 1 a 1 con más de 100 ejemplos en mercados reales.">
+<meta property="og:image" content="https://TU-USUARIO.github.io/logo-es.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Course","name":"Principles Over Patterns: mentoría de mercados financieros","description":"Mentoría 1 a 1 de casi un año sobre análisis técnico, matemático y fundamental, estrategia, gestión, riesgo y psicología del trading.","provider":{"@type":"Organization","name":"Principles Over Patterns (POP)","url":"https://TU-USUARIO.github.io/"},"inLanguage":"es","hasCourseInstance":{"@type":"CourseInstance","courseMode":"online","courseWorkload":"P11M"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"¿Cuánto dura la mentoría?","acceptedAnswer":{"@type":"Answer","text":"Aproximadamente un poco menos de un año, con un avance adaptado a tu ritmo."}},
+{"@type":"Question","name":"¿La mentoría es grupal o individual?","acceptedAnswer":{"@type":"Answer","text":"Es 1 a 1 y completamente personalizada según tu avance."}},
+{"@type":"Question","name":"¿Necesito experiencia previa?","acceptedAnswer":{"@type":"Answer","text":"No. El programa empieza con los conceptos básicos y avanza por módulos."}},
+{"@type":"Question","name":"¿Qué plataforma usan las herramientas?","acceptedAnswer":{"@type":"Answer","text":"Están desarrolladas para MetaTrader 5. Pos Manager Pro incluye el código fuente para adaptarlo a otras plataformas con ayuda de IA."}},
+{"@type":"Question","name":"¿Me garantizan resultados?","acceptedAnswer":{"@type":"Answer","text":"No. Operar en los mercados implica riesgo de pérdida. La mentoría es educativa y no constituye asesoría financiera."}}
+]}
+</script>
+<style>
+:root{--bg:#080808;--bg2:#101010;--line:#2a2418;--gold:#d4a95f;--gold-hi:#ecce94;--ink:#f6f1e7;--mute:#b3aa99;--r:4px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 1.08rem/1.7 "Source Serif 4",Georgia,serif}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+h1,h2,h3,.sans,nav,.btn,summary{font-family:Montserrat,system-ui,sans-serif}
+a{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:96px 0;border-top:1px solid var(--line)}
+h2{font-weight:300;font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.2;letter-spacing:.04em;margin-bottom:20px}
+h3{font-weight:500;font-size:1.1rem;letter-spacing:.03em;color:var(--gold-hi);margin-bottom:8px}
+p.lead{color:var(--mute);max-width:62ch;margin-bottom:40px}
+.gold{background:linear-gradient(120deg,#c49a5c,#ecce94 50%,#c49a5c);-webkit-background-clip:text;background-clip:text;color:transparent}
+header{position:sticky;top:0;z-index:5;background:rgba(8,8,8,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 24px;max-width:1080px;margin:auto;font-size:.85rem;letter-spacing:.06em}
+nav .brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:600;letter-spacing:.2em}
+nav .brand img{width:34px;height:34px;object-fit:cover;border-radius:50%}
+nav ul{display:flex;gap:24px;list-style:none;padding:0}
+nav ul a{color:var(--mute);text-decoration:none}
+nav ul a:hover{color:var(--gold-hi)}
+@media(max-width:760px){nav ul{display:none}}
+.btn{display:inline-block;padding:14px 30px;border:1px solid var(--gold);color:var(--gold-hi);text-decoration:none;font-weight:500;letter-spacing:.08em;font-size:.9rem;border-radius:var(--r);transition:background .2s,color .2s}
+.btn:hover{background:var(--gold);color:#080808}
+.btn.solid{background:var(--gold);color:#080808}
+.btn.solid:hover{background:var(--gold-hi)}
+.hero{padding:72px 0 96px;border:0}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{font-weight:300;font-size:clamp(2.2rem,5.5vw,4rem);line-height:1.1;letter-spacing:.03em;margin-bottom:24px}
+.hero p{color:var(--mute);max-width:52ch;margin-bottom:32px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero img{width:100%;max-width:460px;justify-self:center;border-radius:var(--r)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero img{order:-1;max-width:300px}}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;margin-top:8px;border:1px solid var(--line);border-radius:var(--r)}
+.facts div{padding:28px 24px;border-right:1px solid var(--line)}
+.facts div:last-child{border:0}
+.facts strong{display:block;font:300 2rem Montserrat,sans-serif;color:var(--gold-hi)}
+.facts span{color:var(--mute);font-size:.95rem}
+.principle{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+@media(max-width:820px){.principle{grid-template-columns:1fr;gap:24px}}
+.principle p+p{margin-top:16px}
+/* Plan: ruta ascendente */
+.route{position:relative;margin-left:14px;padding-left:36px;border-left:2px solid var(--line)}
+.stage{position:relative;margin-bottom:28px}
+.stage::before{content:"";position:absolute;left:-46px;top:6px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:2px solid var(--gold)}
+.stage.top::before{background:var(--gold)}
+.stage>h3{font-size:1.25rem;display:flex;gap:12px;align-items:baseline}
+.stage>h3 small{font-weight:400;color:var(--mute);font-size:.8rem}
+.stage>p{color:var(--mute);margin-bottom:12px}
+details{border:1px solid var(--line);border-radius:var(--r);margin-bottom:8px;background:var(--bg2)}
+summary{cursor:pointer;padding:14px 18px;font-weight:500;font-size:.95rem;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:1.2rem;line-height:1;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details ul{padding:0 18px 16px 38px;color:var(--mute)}
+details li{padding:2px 0}
+details li b{font-family:Montserrat,sans-serif;font-weight:500;font-size:.8rem;color:var(--gold);margin-right:8px}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.tool{padding:32px 28px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg2)}
+.tool p{color:var(--mute);font-size:1rem}
+.tool .tag{display:inline-block;margin-top:16px;font:500 .8rem Montserrat,sans-serif;color:var(--gold);letter-spacing:.05em}
+.method{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:36px 48px}
+.method p{color:var(--mute);font-size:1rem}
+.faq details{background:none}
+.faq details p{padding:0 18px 18px;color:var(--mute)}
+.contact{text-align:center}
+.contact p.lead{margin:0 auto 32px}
+footer{border-top:1px solid var(--line);padding:40px 0;color:var(--mute);font-size:.85rem}
+footer p{max-width:80ch;margin:0 auto 10px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+<nav aria-label="Principal">
+<a class="brand" href="#inicio"><img src="logo.png" alt="" width="34" height="34">POP</a>
+<ul>
+<li><a href="#filosofia">Filosofía</a></li>
+<li><a href="#plan">Plan de estudios</a></li>
+<li><a href="#herramientas">Herramientas</a></li>
+<li><a href="#metodo">Método</a></li>
+<li><a href="#faq">Preguntas</a></li>
+</ul>
+<a class="btn" href="#contacto">Aplicar</a>
+</nav>
+</header>
+
+<main id="inicio">
+<section class="hero">
+<div class="wrap">
+<div>
+<h1>Más principios, <span class="gold">menos patrones</span>. Opera con criterio propio.</h1>
+<p>Mentoría 1 a 1 de mercados financieros. Casi un año de formación guiada para entender el mercado, construir una estrategia que sea tuya y manejar el riesgo y las emociones que decide los resultados.</p>
+<div class="cta">
+<a class="btn solid" href="#contacto">Solicitar información</a>
+<a class="btn" href="#plan">Ver plan de estudios</a>
+</div>
+</div>
+<img src="logo-es.png" alt="Logotipo de Más Principios, Menos Patrones: una montaña dorada formada por velas de trading con una bandera en la cima" width="460" height="460">
+</div>
+</section>
+
+<section style="padding:0 0 96px;border:0">
+<div class="wrap">
+<div class="facts">
+<div><strong>1 a 1</strong><span>Mentoría personalizada a tu avance</span></div>
+<div><strong>8+ años</strong><span>De estudio del mercado detrás de la estrategia</span></div>
+<div><strong>100+</strong><span>Ejemplos en mercados reales para practicar</span></div>
+<div><strong>3</strong><span>Herramientas propias incluidas</span></div>
+</div>
+</div>
+</section>
+
+<section id="filosofia">
+<div class="wrap principle">
+<div>
+<h2>Por qué más principios y menos patrones</h2>
+</div>
+<div>
+<p>Los patrones se memorizan y fallan cuando el contexto cambia. Los principios explican por qué se mueve el precio, y se adaptan a cualquier mercado y temporalidad.</p>
+<p>POP te enseña a leer el mercado desde su lógica: dónde hay liquidez, qué ciclo está en marcha, qué dicen los fundamentales y cuánto riesgo tiene sentido asumir. Con eso construyes una ventaja propia en lugar de copiar señales.</p>
+</div>
+</div>
+</section>
+
+<section id="plan">
+<div class="wrap">
+<h2>Plan de estudios: la ruta hacia la cima</h2>
+<p class="lead">Cuatro etapas que se construyen una sobre otra. Abre cada módulo para ver los temas.</p>
+<div class="route">
+
+<div class="stage">
+<h3>A. Conceptos básicos <small>El campamento base</small></h3>
+<p>Cómo funcionan los mercados, sus participantes y el lenguaje que necesitas para avanzar sin huecos.</p>
+</div>
+
+<div class="stage">
+<h3>B. Análisis de mercados <small>La subida</small></h3>
+<p>Tres lentes complementarios para entender qué hace el precio y por qué.</p>
+<details><summary>B1. Análisis técnico</summary><ul>
+<li><b>B11</b>Acción de precio, tiempo y volumen</li>
+<li><b>B12</b>Consolidaciones y liquidez</li>
+<li><b>B13</b>Ciclos de mercado</li>
+<li><b>B14</b>Movimientos armónicos</li>
+<li><b>B15</b>Arreglos premium y descuento</li>
+<li><b>B16</b>Geometría, extensiones y temporadas</li></ul></details>
+<details><summary>B2. Análisis matemático</summary><ul><li>Fundamentos cuantitativos aplicados a la lectura del mercado</li></ul></details>
+<details><summary>B3. Análisis fundamental</summary><ul>
+<li><b>B31</b>Noticias vs. fundamentales</li>
+<li><b>B32</b>Bonos</li>
+<li><b>B33</b>Divisas</li>
+<li><b>B34</b>Commodities</li>
+<li><b>B35</b>Acciones e índices</li>
+<li><b>B36</b>Crypto</li></ul></details>
+</div>
+
+<div class="stage">
+<h3>C. La estrategia <small>El ascenso final</small></h3>
+<p>El resultado de más de 8 años de estudio de los mercados, con más de 100 ejemplos reales para que practiques hasta dominarla.</p>
+</div>
+
+<div class="stage top">
+<h3>D. Gestión, riesgo y psicología <small>La cima</small></h3>
+<p>Lo que separa una buena estrategia de un buen resultado.</p>
+<details><summary>D1. Gestión</summary><ul>
+<li><b>D11</b>Operar vs. invertir</li>
+<li><b>D12</b>Creación de estrategia e historiales</li>
+<li><b>D13</b>Planes de trading y ejecución</li>
+<li><b>D14</b>Capital prop y crecimiento</li></ul></details>
+<details><summary>D2. Riesgo y psicología</summary><ul>
+<li><b>D21</b>Estrategias de riesgo</li>
+<li><b>D22</b>Perfección, avaricia y miedo</li>
+<li><b>D23</b>Gestión de emociones</li>
+<li><b>D24</b>Finanzas personales</li>
+<li><b>D25</b>Operación algorítmica e IA</li></ul></details>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="herramientas">
+<div class="wrap">
+<h2>Tres herramientas incluidas</h2>
+<p class="lead">Software propio para MetaTrader 5 que usarás durante la mentoría y seguirás usando después.</p>
+<div class="tools">
+<article class="tool">
+<h3>PMP · Pos Manager Pro</h3>
+<p>Calcula automáticamente el tamaño de tus operaciones, gestiona alertas de precio y cierres, identifica algunos patrones básicos y copia operaciones entre varias cuentas a la vez. Incluye el código fuente para adaptarlo a otras plataformas con ayuda de IA.</p>
+<span class="tag">MT5 · Código fuente incluido</span>
+</article>
+<article class="tool">
+<h3>SyncTF</h3>
+<p>Sincroniza tus dibujos entre gráficos de distintas temporalidades, como en TradingView pero dentro de MT5. Marcas una vez y lo ves en todos tus gráficos.</p>
+<span class="tag">MT5</span>
+</article>
+<article class="tool">
+<h3>Analyzer</h3>
+<p>Analiza cada cuenta por separado con gráficos y herramientas que muestran qué estás haciendo bien y qué debes corregir en tu operativa.</p>
+<span class="tag">MT5</span>
+</article>
+</div>
+</div>
+</section>
+
+<section id="metodo">
+<div class="wrap">
+<h2>Cómo es trabajar conmigo</h2>
+<div class="method" style="margin-top:32px">
+<div><h3>Uno a uno</h3><p>Sin clases masivas. El ritmo y los temas se ajustan a cómo avanzas tú.</p></div>
+<div><h3>Práctica en mercados reales</h3><p>Más de 100 ejemplos para que apliques la estrategia sobre casos concretos, no solo teoría.</p></div>
+<div><h3>Casi un año</h3><p>El tiempo necesario para pasar de los conceptos básicos a operar con un plan y gestión de riesgo.</p></div>
+<div><h3>Mente y números</h3><p>Se trabajan por igual la técnica, el riesgo y la psicología, que es donde la mayoría de los traders pierde.</p></div>
+</div>
+</div>
+</section>
+
+<section id="faq">
+<div class="wrap faq">
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Cuánto dura la mentoría?</summary><p>Aproximadamente un poco menos de un año, con un avance adaptado a tu ritmo.</p></details>
+<details><summary>¿Es grupal o individual?</summary><p>Es 1 a 1 y completamente personalizada según tu avance.</p></details>
+<details><summary>¿Necesito experiencia previa?</summary><p>No. El programa empieza en los conceptos básicos y avanza por módulos.</p></details>
+<details><summary>¿Qué plataforma usan las herramientas?</summary><p>Están desarrolladas para MetaTrader 5. Pos Manager Pro incluye el código fuente para adaptarlo a otras plataformas con ayuda de IA.</p></details>
+<details><summary>¿Me garantizan resultados?</summary><p>No. Operar en los mercados implica riesgo de pérdida. La mentoría es educativa y no constituye asesoría financiera.</p></details>
+</div>
+</section>
+
+<section id="contacto" class="contact">
+<div class="wrap">
+<h2>Da el primer paso</h2>
+<p class="lead">Cuéntame tu experiencia y tus objetivos. Te responderé con información sobre el programa y los siguientes pasos.</p>
+<a class="btn solid" href="mailto:contacto@tudominio.com?subject=Informes%20sobre%20la%20mentor%C3%ADa%20POP">Escríbeme</a>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<p><strong class="sans">Principles Over Patterns</strong> · Financial Markets Mentorship</p>
+<p>Aviso de riesgo: operar en mercados financieros conlleva un alto riesgo y puedes perder parte o la totalidad de tu capital. El contenido es únicamente educativo y no constituye asesoría financiera ni recomendación de inversión. Los resultados pasados no garantizan resultados futuros.</p>
+</div>
+</footer>
+</body>
+</html>
